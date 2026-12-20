@@ -66,7 +66,7 @@ export default function Contact() {
           <Icon name="arrow_outward" className="text-[16px]" />
         </a>
 
-        <a href='/public/Omar_Salah_Resume.pdf' target="_blank" rel="noopener noreferrer" className={secondaryBtn}>
+        <a href='/Omar_Salah_Resume.pdf' target="_blank" rel="noopener noreferrer" className={secondaryBtn}>
           <PiReadCvLogoBold/>
           <span>Resume</span>
           <MdOutlineFileDownload/>
